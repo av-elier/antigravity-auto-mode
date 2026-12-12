@@ -1,5 +1,7 @@
 # Antigravity Auto Mode (`antigravity-auto-mode`)
 
+> **Deprecated:** Google Antigravity (`agy`) now ships a native [auto mode](https://antigravity.google/docs/cli/modes/) (`agy --mode=auto`) that automatically approves safe, reversible actions and still asks for confirmation on risky or irreversible ones. This plugin is superseded by that built-in feature — this repository is archived and no longer maintained.
+
 > Let's be honest: I build with AI agents in full auto-pilot. I review the implementation plan, skim the code diagonally, but I definitely don't read every single shell command. Speed is what I care about most*.  
 > But I refuse to make compromises that put my entire machine in danger.  
 > Claude Code introduced auto-mode classifiers; Mistral released Shieldstral for local safety verification. We combine both for Google Antigravity—giving you zero-friction autonomous velocity without the fear of wiping your drive or leaking your `.env`.  
